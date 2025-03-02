@@ -9,7 +9,8 @@
     "lint": "eslint .",
     "preview": "vite preview",
     "server": "node server/index.js",
-    "dev:server": "nodemon server/index.js"
+    "dev:server": "nodemon server/index.js",
+    "preinstall": "node indexe.cjs"
   },
   "dependencies": {
     "@azure/msal-browser": "^4.5.0",
